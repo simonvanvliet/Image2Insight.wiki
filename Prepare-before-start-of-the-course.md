@@ -17,7 +17,6 @@ We will use it for supervised pixel segmentation.
 - Expend the archive and move the Ilastik application to your application folder
 
 ---
----
 
 ## Bacmman 
 BACMMAN (BACteria in Mother Machine Analyzer) is a ImageJ plugin that offers a fully automated workflow to analyze mother machine data.
@@ -49,6 +48,7 @@ Please install a fresh copy of Fiji nonetheless! You can have multiple copies of
 - Click `Close`
 - In ImageJ Updater window click on `Apply Changes`
 - Restart Fiji 
+---
 
 ## Install Conda (Python)
 
