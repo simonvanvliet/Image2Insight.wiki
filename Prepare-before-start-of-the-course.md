@@ -54,8 +54,6 @@ Please install a fresh copy of Fiji nonetheless! You can have multiple copies of
 
 Note: all our code has been tested with Conda version 4.11 and python version 3.9
 
----
-
 ### Install Conda
 - Install MiniConda (minimal conda install). Follow instructions on: [https://docs.conda.io/projects/continuumio-conda/en/latest/user-guide/install/macos.html](https://docs.conda.io/projects/continuumio-conda/en/latest/user-guide/install/macos.html)
 - If you already installed conda, please update to latest version using:
@@ -70,8 +68,6 @@ conda update --all
 ```
 conda install python=3.9
 ```
-
----
 
 ### Install Jupyter Labs
 - In the course we will use Jupyter Labs. 
@@ -94,7 +90,6 @@ jupyter-lab
 - This will open Jupyter Labs in a new tab in your default browser
 - To end the session, open the terminal and press `ctr+C`, after that you can close the browser tab
 
----
 
 ### Create new Conda Environment
 - For each project we will use a separate conda environment. 
@@ -121,7 +116,6 @@ conda create --name i2i_p0_env python=3.9 ipykernel numpy scipy scikit-image mat
     - If you cannot see this Kernel, try restarting Jupyter Labs
 - Run the [test_notebook](https://github.com/simonvanvliet/Image2Insight/blob/ff107b19233f96223ef290fb8baac39cb8baecab/Setup/test_notebook.ipynb) provided in the "Setup" folder in the repository
 
----
 
 ### Notes  
 #### Trouble shooting
