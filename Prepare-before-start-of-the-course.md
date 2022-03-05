@@ -16,6 +16,9 @@ We will use it for supervised pixel segmentation.
 - Download here: https://www.ilastik.org/download.html#beta
 - Expend the archive and move the Ilastik application to your application folder
 
+---
+---
+
 ## Bacmman 
 BACMMAN (BACteria in Mother Machine Analyzer) is a ImageJ plugin that offers a fully automated workflow to analyze mother machine data.
 
