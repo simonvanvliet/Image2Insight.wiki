@@ -70,12 +70,13 @@ In addition we need a combined image with the red and green channels.
 - Save it in your project folder as 'proj0-ilastik'
 
 - First read this page https://www.ilastik.org/documentation/pixelclassification/pixelclassification
-- Then, follow the `getting_started_ilastik.pdf' guide in the project0 folder of the repository.
-  - **Important: when adding the input data, you might have to change the axis order, double click on the axis order (e.g. `zcyx`) and change to `tcyx.**
+- Then, follow the 'getting_started_ilastik.pdf' guide in the project0 folder of the repository.
+  - **Important: when adding the input data, you might have to change the axis order: double click on the axis order (e.g. `zcyx`) and change to `tcyx`.**
 - First try to segment on the red-green channel. 
 - Then repeat on the phase contrast channel instead 
   - **Important: spend max 20 min on this step!** (We will use the data from the step above for the next step)
-- ## Post-process with Python
+  
+## Post-process with Python
 - Follow the post_process_segementation notebook in the project 0 folder in the repository
 
 
