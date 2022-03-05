@@ -5,6 +5,7 @@ We will use the following software:
 - Ilastik
 - BACMMAN
 - Conda (Python)
+
 Please install these following the instructions below. 
 Whenever possible, please install the exact software versions we indicate below to avoid unexpected problems.
 
