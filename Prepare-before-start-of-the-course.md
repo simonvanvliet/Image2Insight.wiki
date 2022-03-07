@@ -102,7 +102,7 @@ conda create --name [environment_name] [list of packages to install]
 - We now create the environment for the first project, using:
 
 ```
-conda create --name i2i_p0_env python=3.9 ipykernel numpy scipy scikit-image matplotlib
+conda create --name i2i_test_env python=3.9 ipykernel numpy scipy matplotlib
 ```
 
 - Note: to be able to use the environment within Jupyter you need to install the `ipykernel` package
@@ -112,7 +112,7 @@ conda create --name i2i_p0_env python=3.9 ipykernel numpy scipy scikit-image mat
 - Open Jupyter Labs as described above
 - You can choose the Kernel from Menu Kernel -> Change Kernel or from the selector in the upper right corner. 
     - See: https://doc.cocalc.com/howto/jupyter-kernel-selection.html 
-- Choose the Kernel named `Python [conda env:i2i_p0_env]`
+- Choose the Kernel named `Python [conda env:i2i_test_env]`
     - If you cannot see this Kernel, try restarting Jupyter Labs
 - Run the [test_notebook](https://github.com/simonvanvliet/Image2Insight/blob/ff107b19233f96223ef290fb8baac39cb8baecab/Setup/test_notebook.ipynb) provided in the "Setup" folder in the repository
 
