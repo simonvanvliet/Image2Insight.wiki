@@ -153,7 +153,7 @@ jupyter-lab
 
 #### Alternatives
 
-- You can use Anaconda (conda + many pre-instaled packages) instead of miniconda: [https://docs.anaconda.com/anaconda/install/index.html](https://docs.anaconda.com/anaconda/install/index.html)
+- You can use [Anaconda](https://docs.anaconda.com/anaconda/install/index.html) (conda + many pre-instaled packages) instead of miniconda.
 
 - You can use Jupyter Notebook instead of Jupyter Lab
   - Both have same functionality, but Jupyter Lab has a bit nicer interface
