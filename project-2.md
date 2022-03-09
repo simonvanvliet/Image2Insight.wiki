@@ -129,3 +129,7 @@ Another good way to visualize tracking is to use the Kymograph view:
 * To display all bacteria tracks use the shortcut `crtl + Q`. Tracks will be displayed as colored lines connecting neighboring time points.
 
 ![](https://github.com/jeanollion/bacmman/wiki/resources/tuto_distnet/8_seg_track_results.png)
+
+## Export Data
+
+To come

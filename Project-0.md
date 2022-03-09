@@ -29,12 +29,12 @@ For this to work you need the following tools. Install them if you do not have t
 - **Mac OSX Only**: install OS X command line tools using: `xcode-select --install`
 - Install [Homebrew](https://docs.brew.sh/Installation#4) package manager using: `/bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/HEAD/install.sh)"`
   - You will be asked for your admin password!
-- Install curl using: `brew install curl`
+- Install wget using: `brew install wget`
 
 Now we can download and extract the data:
 
 - Navigate to the data folder, e.g. `cd ~/I2ICourse/RawData/`
-- Download the first data set using: `curl -o project0.zip https://drive.switch.ch/index.php/s/YF5Jt6DiMpzzZ3C/download`
+- Download the first data set using: `wget -O project0.zip https://drive.switch.ch/index.php/s/YF5Jt6DiMpzzZ3C/download`
 - Extract the data using: `unzip project0.zip`
   - You should now have a folder `~/I2ICourse/RawData/project0/` containing 3 tif files.
 - We can delete the zip-file using: `rm project0.zip`
