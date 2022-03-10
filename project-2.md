@@ -130,6 +130,13 @@ Another good way to visualize tracking is to use the Kymograph view:
 
 ![](https://github.com/jeanollion/bacmman/wiki/resources/tuto_distnet/8_seg_track_results.png)
 
-## Export Data
+## Post-processing in Python
 
-To come
+Setup a new conda environment:
+
+- `conda create --name i2i_p2_env -c conda-forge python=3.9 ipykernel numpy scipy matplotlib scikit-image pandas napari seaborn`
+- `conda activate i2i_p2_env`
+- `pip install PyBacmman`
+
+Now open notebook `0_making_selection` in the project 2 folder of the repository
+
