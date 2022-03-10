@@ -134,10 +134,13 @@ In addition we need a combined image with the red and green channels.
 - Follow the 'getting_started_ilastik.pdf' guide in the project0 folder of the repository.
   - **Important: when adding the input data, you might have to change the axis order: double click on the axis order (e.g. `zcyx`) and change to `tcyx`.**
 - You can find more detailed instructions (and a movie) [here](https://www.ilastik.org/documentation/pixelclassification/pixelclassification)
+- **Important Export in `hdf5` format!!!!**
 
 - First try to segment on the red-green channel.
 - Then repeat on the phase contrast channel instead
   - **Important: spend max 20 min on this step!** (We will use the data from the step above for the next step)
+
+
 
 ## Post-process with Python
 
