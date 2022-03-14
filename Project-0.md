@@ -52,7 +52,7 @@ Here we assume you will place all processed data (output from all steps below) i
 
 ### Create new conda environment
 
-- Navigate to the project0 folder in the repository using: `cd ~/I2ICourse/Image2Insight/Project0`
+- Navigate to the project0 folder in the repository using: `cd ~/I2ICourse/Image2Insight/Project0-Ilastik/`
 - Create a new conda environment using the provided requirements file using: `conda env create -f i2i_p0_env.yml`
 
 ## Data preprocessing with Fiji
@@ -92,7 +92,7 @@ Here we will use the HyperStackReg plugin
 #### Install HyperStackReg
 
 - Download HyperStackReg_.class from [here](https://github.com/ved-sharma/HyperStackReg)
-- To install, simply copy the downloaded JAR file in the plugins folder inside the Fiji folder.
+- To install, simply copy the downloaded .class file in the plugins folder inside the Fiji folder.
   - On Mac systems you can look inside 'Fiji.app' by right clicking and selecting 'Show Package Contents'.
 - Restart Fiji
 
