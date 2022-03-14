@@ -52,7 +52,7 @@ Here we assume you will place all processed data (output from all steps below) i
 
 ### Create new conda environment
 
-- Navigate to the project0 folder in the repository using: `cd ~/I2ICourse/Image2Insight/Project0_Ilastik`
+- Navigate to the project0 folder in the repository using: `cd ~/I2ICourse/Image2Insight/Project0`
 - Create a new conda environment using the provided requirements file using: `conda env create -f i2i_p0_env.yml`
 
 ## Data preprocessing with Fiji
@@ -65,11 +65,11 @@ Before pre-processing we need to merge the color channels.
 
 - Open the individual color images (proj0-pos0-[c].tif, where c={r,g,p})
 - `Image` -> `Color` -> `Merge Channels`
+- Make sure `Create composite` is selected
 - Under C1 (red) select the [r] image
 - Under C2 (green) select the [g] image
 - Under C4 (grey) select the [p] image
-- Make sure `Create composite` is selected
-- Make sure `Keep source images` is deselected
+
 - Save on disk as proj0-pos0-merged.tif
   - use your processed data folder, e.g.: `~/I2ICourse/ProcessedData/project0/`
 
