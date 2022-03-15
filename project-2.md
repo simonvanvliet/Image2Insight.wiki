@@ -131,6 +131,12 @@ Another good way to visualize tracking is to use the Kymograph view:
 
 ![](https://github.com/jeanollion/bacmman/wiki/resources/tuto_distnet/8_seg_track_results.png)
 
+## Export the data
+
+* Go to the `Home tab`
+* Select the object `Bacteria` and the task `Extract Measurements`
+* Choose the menu command `Run > Run Selected Tasks`
+
 ## Post-processing in Python
 
 Setup a new conda environment:
