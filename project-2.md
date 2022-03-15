@@ -2,7 +2,7 @@
 
 ## Getting started
 
-This tutorial has been adapted from [this Wiki](https://github.com/jeanollion/bacmman/wiki/DistNet) page of Jean Ollion Simon van Vliet.
+This tutorial has been adapted from [this Wiki](https://github.com/jeanollion/bacmman/wiki/DistNet) page of Jean Ollion by Simon van Vliet.
 
 Bacmman is described extensively in this [Nature Protocols article](https://doi.org/10.1038/s41596-019-0216-9), however note that some parts are outdated. 
 
