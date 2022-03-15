@@ -6,7 +6,7 @@
 
 Delta is now available on conda-forge. Here we will create a new environment and install delta2 and ipykernel. Sometimes Conda can be a bit slow, and in the case of delta2 it might get stuck for a very long time.
 
-Luckily there is a newer alternative to conda, called [mamba](https://mamba.readthedocs.io/en/latest/index.html). mamba and conda work interchangeably, ans use same syntax: just replace `conda` with `mamba`. One exception: activating and deactivating environments has to be done with `conda`. 
+Luckily there is a newer alternative to conda, called [mamba](https://mamba.readthedocs.io/en/latest/index.html). mamba and conda work interchangeably, and use the same syntax: just replace `conda` with `mamba`. One exception: activating and deactivating environments has to be done with `conda`. 
 
 - First install mamba using `conda install mamba -n base -c conda-forge`
 - Then we can use mamba to install delta2.0 using:
