@@ -83,6 +83,7 @@ To download them:
 ## Run tracking and segmentation
 
 * Go back to the `Home` tab
+* Select the objects Microchannels and Bacteria at the same time
 * Select the task: `Segmentation & Tracking`
 * Choose the menu command `Run > Run Selected Tasks`
 
