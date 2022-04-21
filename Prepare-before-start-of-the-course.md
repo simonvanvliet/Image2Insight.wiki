@@ -6,10 +6,11 @@ We will use the following software:
 
 - Ilastik
 - BACMMAN
-- Conda (Python)
+- Conda (Python) -> We will use cloud-based computers to run our Python code, you do not have to install this on your private machines
 
 Please install these following the instructions below.  
-Whenever possible, please install the exact software versions we indicate below to avoid unexpected problems.
+
+---
 
 ## Ilastik
 
@@ -17,7 +18,7 @@ Ilastik is a flexible GUI based application that offers several machine learning
 We will use it for supervised pixel segmentation.
 
 - We will use Ilastik beta version 1.4.0b21 (or newer) in the course
-- Download [here](https://www.ilastik.org/download.html#beta)
+- Download it [here](https://www.ilastik.org/download.html#beta)
 - Expend the archive and move the Ilastik application to your application folder
 
 ---
@@ -35,7 +36,8 @@ BACMMAN (BACteria in Mother Machine Analyzer) is a ImageJ plugin that offers a f
   
 ### Already have Fiji installed?
 
-Please install a fresh copy of Fiji nonetheless! You can have multiple copies of Fiji on your computer, simply rename the new copy of Fiji to e.g. Fiji_Bacmman.
+Please install a fresh copy of Fiji nonetheless!  
+You can have multiple copies of Fiji on your computer, simply rename the new copy of Fiji to e.g. Fiji_Bacmman.
 
 ### Update Fiji
 
@@ -44,7 +46,7 @@ Please install a fresh copy of Fiji nonetheless! You can have multiple copies of
   - Go to `Help` -> `Update`
   - In ImageJ Updater window click on `Apply Changes`
 - Restart Fiji
-- Repeat until message 'Your ImageJ is up to date!' message appears 
+- Repeat until message 'Your ImageJ is up to date!' message appears
 
 ### Install Bacmman
 
@@ -60,14 +62,58 @@ Please install a fresh copy of Fiji nonetheless! You can have multiple copies of
   
 ---
 
-## Install Conda (Python)
+### Max OSX Only: Install terminal packages
+
+Although Mac OSX has a number of Terminal packages included by default (e.g. git), other need to be installed manually. [Homebrew](https://docs.brew.sh/Installation#4) is a convenient package manager that allows you to obtain these packages. To install, follow these instructions:
+
+- install OS X command line tools using: `xcode-select --install`
+- Install [Homebrew](https://docs.brew.sh/Installation#4) package manager using: `/bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/HEAD/install.sh)"`
+  - You will be asked for your admin password!
+- Install wget using: `brew install wget`
+
+---
+
+## Optional: Download jupyter notebooks for course
+
+**Note: during the course we will use cloud-based computers for this step, so you do not have to do this on your private machine.**
+
+These instructions are provided for the sake of completeness in case you want to continue working on the project after the course.
+
+- We need to obtain the code we need for the course by cloning the Git repository
+
+- Open the command line and navigate to your home folder, then create a new folder called `I2ICourse` for the course:
+
+```zsh
+cd ~
+mkdir I2ICourse
+```
+
+- Next navigate to this new folder and use the `git clone` command to download the course code:
+
+```zsh
+cd ~/I2ICourse/
+git clone https://github.com/simonvanvliet/Image2Insight.git
+```
+
+- This will create the folder `~/I2ICourse/Image2Insight/` which contains all the Jupyter notebooks as well as the other course files
+
+---
+
+## Optional: Install Conda (Python)
+
+**Note: during the course we will use cloud-based computers for this step, so you do not have to do this on your private machine.**
+
+These instructions are provided for the sake of completeness in case you want to continue working on the project after the course.
 
 Note: all our code has been tested with Conda version 4.11 and python version 3.9
 
-### Install Conda
+### Install Anaconda
 
-- Install MiniConda (minimal conda install). Follow instructions on: [https://docs.conda.io/projects/continuumio-conda/en/latest/user-guide/install/macos.html](https://docs.conda.io/projects/continuumio-conda/en/latest/user-guide/install/macos.html)
-- If you already installed conda, please update to latest version using:
+- Important: if you have an older version of Anaconda installed (Anaconda2 or below) please first remove it and re-install the latest Anaconda3 version!
+
+- Install [Anaconda](https://docs.anaconda.com/anaconda/install/index.html) following the provided instruction.
+
+- If you already have an Anaconda3 (or Mini Conda) installation, please update to latest version using:
 
 ```zsh
 conda update conda
@@ -80,87 +126,91 @@ conda update --all
 conda install python=3.9
 ```
 
-### Install Jupyter Labs
+Note: alternatively you can install MiniConda, this is a minimal conda install that takes up much less space than Anaconda, but provides identical functionality. Follow instructions [here](https://docs.conda.io/projects/continuumio-conda/en/latest/user-guide/install/macos.html).
 
-- In the course we will use Jupyter Labs. 
-- We will install Jupyter labs in the base environment such that we can use it with all virtual environments. Install using:
+### Install Mamba
 
-```zsh
-conda activate base
-pip install jupyterlab
-conda install -c conda-forge nb_conda_kernels
-```
+The conda package manager can be rather slow at times. Specifically it does not work well at all with one of the packages we will use.
 
-#### Test Installation
+Luckily there is a newer alternative to conda, called [mamba](https://mamba.readthedocs.io/en/latest/index.html). mamba and conda work interchangeably, and use same syntax: just replace `conda` with `mamba`. One exception: activating and deactivating environments has to be done with `conda`.
 
-- You need to open Jupyter from the base environment:
+- Install mamba using
 
 ```zsh
-conda activate base
-jupyter-lab
+conda install mamba -n base -c conda-forge
 ```
-
-- This will open Jupyter Labs in a new tab in your default browser
-- To end the session, open the terminal and press `ctr+C`, after that you can close the browser tab
 
 ### Create new Conda Environment
 
-- For each project we will use a separate conda environment. 
+- It is best practice to use a separate conda environment for each project, this way you avoid conflicts in package requirements.
+
 - You can create a new conda environment with the following command:
 
 ```zsh
 conda create --name [environment_name] [list of packages to install]
 ```
 
-- We now create the environment for the first project, using:
+- Alternatively you can create a new environment from a `.yml` environment file that specifies all packages:
 
 ```zsh
-conda create --name i2i_test_env python=3.9 ipykernel numpy scipy matplotlib
+conda env create -f environment.yml
 ```
 
-- Note: to be able to use the environment within Jupyter you need to install the `ipykernel` package
+- As mentioned above, conda can be slow to use, so if you installed `mamba` as described above you use this to create a new environment, by simply using `mamba env create ...`.
 
-#### Test new Conda Environment
+- We now create the environment for the course, using:
 
-- Open Jupyter Labs as described above
-- You can choose the Kernel from Menu Kernel -> Change Kernel or from the selector in the upper right corner.
-  - See [here](https://doc.cocalc.com/howto/jupyter-kernel-selection.html)
-- Choose the Kernel named `Python [conda env:i2i_test_env]`
-  - If you cannot see this Kernel, try restarting Jupyter Labs
-- Run the [test_notebook](https://github.com/simonvanvliet/Image2Insight/blob/ff107b19233f96223ef290fb8baac39cb8baecab/Setup/test_notebook.ipynb) provided in the "Setup" folder in the repository
-  - You can download the notebook code from github or clone entire repository using `git clone https://github.com/simonvanvliet/Image2Insight.git`
-
-### Notes  
-
-#### Trouble shooting
-
-- If you have trouble installing Jupyter in the base environment (e.g. because you are using an older Conda installation),install Jupyter instead separately in each virtual environment, using:
-
-```python
-conda activate [environment_name]
-pip install jupyterlab
+```zsh
+mamba env create -f i2i_env.yml
 ```
 
-- Then open Jupyter from within the desired environment, using:
+---
 
-```python
-conda activate [environment_name]
-jupyter-lab
+## Optional: Test Conda environment
+
+**Note: during the course we will use cloud-based computers for this step, so you do not have to do this on your private machine.**
+
+These instructions are provided for the sake of completeness in case you want to continue working on the project after the course.
+
+- First navigate to your project folder
+
+```zsh
+cd ~/I2ICourse/
 ```
+
+- Then activate the conda environment:
+
+```zsh
+conda activate i2i_env
+```
+
+- Next open jupyter-labs:
+  
+```zsh
+jupyter lab
+```
+
+- In Jupyter labs, navigate to `Image2Insight/Setup/`
+- Then open the `test_notebook.ipynb`
+- Now run the notebook (see here for [instructions](https://jupyterlab.readthedocs.io/en/stable/getting_started/overview.html))
+
+---
+
+## Notes
+
+### Trouble-shooting
 
 - In case of persistent problems, try deleting your existing Conda installation and install the latest version from link above.
   - Note: make sure to backup essential conda environments before doing this!
 
-#### Alternatives
-
-- You can use [Anaconda](https://docs.anaconda.com/anaconda/install/index.html) (conda + many pre-instaled packages) instead of miniconda.
+### Alternatives
 
 - You can use Jupyter Notebook instead of Jupyter Lab
   - Both have same functionality, but Jupyter Lab has a bit nicer interface
   - To install: replace `jupyterlab` with `notebook`
   - To open: replace `jupyter-lab` with `jupyter notebook`
 
-- [Visual Studio Code (VS Code)](https://code.visualstudio.com) is a cross-platform app that you can use to run Jupyter Notebooks. Ih has some added advantage compared to Jupyter Notebook / Jupyter Lab:
+- [Visual Studio Code (VS Code)](https://code.visualstudio.com) is a cross-platform app that you can use to run Jupyter Notebooks. It has some added advantage compared to Jupyter Notebook / Jupyter Lab:
   - VS Code has a nice and fully customizable interface
   - VS Code has a great build-in debugger
   - VS Code offers several useful extensions such as:
