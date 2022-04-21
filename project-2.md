@@ -2,7 +2,7 @@
 
 ## Getting started
 
-This tutorial has been adapted from [this Wiki](https://github.com/jeanollion/bacmman/wiki/DistNet) page of Jean Ollion Simon van Vliet.
+This tutorial has been adapted from [this Wiki](https://github.com/jeanollion/bacmman/wiki/DistNet) page of Jean Ollion by Simon van Vliet.
 
 Bacmman is described extensively in this [Nature Protocols article](https://doi.org/10.1038/s41596-019-0216-9), however note that some parts are outdated. 
 
@@ -83,6 +83,7 @@ To download them:
 ## Run tracking and segmentation
 
 * Go back to the `Home` tab
+* Select the objects Microchannels and Bacteria at the same time
 * Select the task: `Segmentation & Tracking`
 * Choose the menu command `Run > Run Selected Tasks`
 
@@ -129,6 +130,12 @@ Another good way to visualize tracking is to use the Kymograph view:
 * To display all bacteria tracks use the shortcut `crtl + Q`. Tracks will be displayed as colored lines connecting neighboring time points.
 
 ![](https://github.com/jeanollion/bacmman/wiki/resources/tuto_distnet/8_seg_track_results.png)
+
+## Export the data
+
+* Go to the `Home tab`
+* Select the object `Bacteria` and the task `Extract Measurements`
+* Choose the menu command `Run > Run Selected Tasks`
 
 ## Post-processing in Python
 
