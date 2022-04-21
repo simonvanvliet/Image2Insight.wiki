@@ -68,16 +68,7 @@ unzip RawData.zip
 - Unzip the compressed file inside your data folder.
   - The data should now be located in `~/I2ICourse/Project0/RawData`
 
-<<<<<<< HEAD
 ---
-=======
-Here we assume you will place all processed data (output from all steps below) in the following folder: `~/I2ICourse/ProcessedData/project0/`
-
-### Create new conda environment
-
-- Navigate to the project0 folder in the repository using: `cd ~/I2ICourse/Image2Insight/Project0-Ilastik/`
-- Create a new conda environment using the provided requirements file using: `conda env create -f i2i_p0_env.yml`
->>>>>>> 180e499faeca2cde2b84a43ad267d9cea98f1e5f
 
 ## Data preprocessing with Fiji
 
@@ -95,42 +86,7 @@ Before pre-processing we need to merge the color channels.
 - Under C4 (grey) select the [p] image
 
 - Save on disk as proj0-pos0-merged.tif
-<<<<<<< HEAD
   - use your processed data folder, e.g.: `~/I2ICourse/Project0/ProcessedData/`
-=======
-  - use your processed data folder, e.g.: `~/I2ICourse/ProcessedData/project0/`
-
-### Registration
-
-To compensate for stage/sample drift the images can be registered (aligned between frames).
-There are different forms of registration:
-
-- Translation: compensates for (x,y) movement only
-- Rigid body: compensates for (x,y) movement and rotation
-- Scaled rotation: compensates for (x,y) movement, rotation, and scaling
-- Affine and other forms with even more degrees of freedom.
-
-For most experiments translation is sufficient. It also causes the least amount of artifacts.
-
-Do do not use Scaled rotation or other methods with many degrees of freedom if you plan to quantify cell shape!
-
-Here we will use the HyperStackReg plugin
-
-#### Install HyperStackReg
-
-- Download HyperStackReg_.class from [here](https://github.com/ved-sharma/HyperStackReg)
-- To install, simply copy the downloaded .class file in the plugins folder inside the Fiji folder.
-  - On Mac systems you can look inside 'Fiji.app' by right clicking and selecting 'Show Package Contents'.
-- Restart Fiji
-
-#### Use HyperStackReg
-
-- Open proj0-pos0-merged.tif
-- Got to `Plugins` -> `HyperStackReg`
-- Set Transformation to `Translation`
-- Select only the phase contrast channel (likely channel 3) for alignment
-- Click `OK`
->>>>>>> 180e499faeca2cde2b84a43ad267d9cea98f1e5f
 
 ### Crop Image
 
